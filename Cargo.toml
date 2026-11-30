@@ -2,6 +2,11 @@
 name = "virsh-rs"
 version = "0.1.0"
 edition = "2024"
+description = "TUI для управления виртуальными машинами libvirt (qemu:///system) с интерфейсом RU/EN"
+license = "MIT"
+repository = "https://github.com/ekhalanskiy/virsh-rs"
+keywords = ["libvirt", "kvm", "qemu", "tui", "virsh"]
+categories = ["command-line-utilities", "virtualization"]
 
 [dependencies]
 crossterm = "0.29.0"

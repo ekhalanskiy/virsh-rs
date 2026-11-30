@@ -11,7 +11,9 @@ import time
 
 import pyte
 
-BIN = "/mnt/SSD/Programming/Rust/Virsh-rs/target/debug/virsh-rs"
+BIN = os.environ.get(
+    "VIRSH_RS_BIN", "/mnt/SSD/Programming/Rust/Virsh-rs/target/debug/virsh-rs"
+)
 mode = sys.argv[1] if len(sys.argv) > 1 else "main"
 
 screen = pyte.Screen(100, 30)
