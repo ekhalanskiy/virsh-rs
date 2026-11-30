@@ -1,5 +1,8 @@
 # virsh-rs
 
+[![ci](https://github.com/ekhalanskiy/virsh-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/ekhalanskiy/virsh-rs/actions/workflows/ci.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 TUI для управления виртуальными машинами libvirt с консоли: список доменов,
 запуск и остановка, пауза, автозапуск, переключение языка RU/EN.
 
